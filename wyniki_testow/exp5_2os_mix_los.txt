@@ -1,0 +1,19 @@
+Turniej 2-osobowy: 4000 rozdan na pare, MCTS 1000 iteracji, REINFORCE stochastyczny, model: reinforce_mix.pt
+
+--- Mecz 2-os: reinforce vs losowy (4000 rozdan) ---
+  rozdanie 500/4000 (0s)  reinforce: +0.562  losowy: -0.562
+  rozdanie 1000/4000 (0s)  reinforce: +0.877  losowy: -0.877
+  rozdanie 1500/4000 (0s)  reinforce: +0.867  losowy: -0.867
+  rozdanie 2000/4000 (0s)  reinforce: +0.890  losowy: -0.890
+  rozdanie 2500/4000 (0s)  reinforce: +0.965  losowy: -0.965
+  rozdanie 3000/4000 (0s)  reinforce: +0.987  losowy: -0.987
+  rozdanie 3500/4000 (0s)  reinforce: +0.996  losowy: -0.996
+  rozdanie 4000/4000 (1s)  reinforce: +0.977  losowy: -0.977
+
+================================================================================================
+PODSUMOWANIE POJEDYNKOW 2-OSOBOWYCH (4000 rozdan na pare, rotacja miejsc 50/50)
+================================================================================================
+mecz (A vs B)                 sr. A  +-95% CI     ms A     ms B  werdykt
+reinforce vs losowy          +0.977     0.138    0.045    0.000  reinforce istotnie lepszy
+
+Kontrola zero-sumowosci (maks. odchylenie): 0.000000 (powinno byc 0)

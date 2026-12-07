@@ -1,0 +1,76 @@
+Turniej 2-osobowy: 4000 rozdan na pare, MCTS 1000 iteracji, REINFORCE stochastyczny, model: reinforce.pt
+
+--- Mecz 2-os: reinforce vs mcts (4000 rozdan) ---
+  rozdanie 500/4000 (15s)  reinforce: -0.638  mcts: +0.638
+  rozdanie 1000/4000 (30s)  reinforce: -0.325  mcts: +0.325
+  rozdanie 1500/4000 (46s)  reinforce: -0.429  mcts: +0.429
+  rozdanie 2000/4000 (61s)  reinforce: -0.480  mcts: +0.480
+  rozdanie 2500/4000 (76s)  reinforce: -0.413  mcts: +0.413
+  rozdanie 3000/4000 (91s)  reinforce: -0.392  mcts: +0.392
+  rozdanie 3500/4000 (107s)  reinforce: -0.420  mcts: +0.420
+  rozdanie 4000/4000 (123s)  reinforce: -0.404  mcts: +0.404
+
+--- Mecz 2-os: reinforce vs heurystyczny (4000 rozdan) ---
+  rozdanie 500/4000 (0s)  reinforce: -0.350  heurystyczny: +0.350
+  rozdanie 1000/4000 (0s)  reinforce: -0.074  heurystyczny: +0.074
+  rozdanie 1500/4000 (0s)  reinforce: -0.134  heurystyczny: +0.134
+  rozdanie 2000/4000 (0s)  reinforce: -0.173  heurystyczny: +0.173
+  rozdanie 2500/4000 (0s)  reinforce: -0.095  heurystyczny: +0.095
+  rozdanie 3000/4000 (0s)  reinforce: -0.092  heurystyczny: +0.092
+  rozdanie 3500/4000 (0s)  reinforce: -0.102  heurystyczny: +0.102
+  rozdanie 4000/4000 (0s)  reinforce: -0.094  heurystyczny: +0.094
+
+--- Mecz 2-os: reinforce vs losowy (4000 rozdan) ---
+  rozdanie 500/4000 (0s)  reinforce: +0.772  losowy: -0.772
+  rozdanie 1000/4000 (0s)  reinforce: +1.017  losowy: -1.017
+  rozdanie 1500/4000 (0s)  reinforce: +0.915  losowy: -0.915
+  rozdanie 2000/4000 (0s)  reinforce: +0.864  losowy: -0.864
+  rozdanie 2500/4000 (0s)  reinforce: +0.938  losowy: -0.938
+  rozdanie 3000/4000 (0s)  reinforce: +0.962  losowy: -0.962
+  rozdanie 3500/4000 (1s)  reinforce: +0.941  losowy: -0.941
+  rozdanie 4000/4000 (1s)  reinforce: +0.949  losowy: -0.949
+
+--- Mecz 2-os: mcts vs heurystyczny (4000 rozdan) ---
+  rozdanie 500/4000 (13s)  mcts: +0.228  heurystyczny: -0.228
+  rozdanie 1000/4000 (26s)  mcts: +0.434  heurystyczny: -0.434
+  rozdanie 1500/4000 (39s)  mcts: +0.358  heurystyczny: -0.358
+  rozdanie 2000/4000 (53s)  mcts: +0.347  heurystyczny: -0.347
+  rozdanie 2500/4000 (66s)  mcts: +0.412  heurystyczny: -0.412
+  rozdanie 3000/4000 (79s)  mcts: +0.417  heurystyczny: -0.417
+  rozdanie 3500/4000 (92s)  mcts: +0.388  heurystyczny: -0.388
+  rozdanie 4000/4000 (105s)  mcts: +0.397  heurystyczny: -0.397
+
+--- Mecz 2-os: mcts vs losowy (4000 rozdan) ---
+  rozdanie 500/4000 (14s)  mcts: +0.816  losowy: -0.816
+  rozdanie 1000/4000 (27s)  mcts: +1.017  losowy: -1.017
+  rozdanie 1500/4000 (42s)  mcts: +1.121  losowy: -1.121
+  rozdanie 2000/4000 (56s)  mcts: +1.113  losowy: -1.113
+  rozdanie 2500/4000 (70s)  mcts: +1.219  losowy: -1.219
+  rozdanie 3000/4000 (84s)  mcts: +1.245  losowy: -1.245
+  rozdanie 3500/4000 (98s)  mcts: +1.229  losowy: -1.229
+  rozdanie 4000/4000 (111s)  mcts: +1.247  losowy: -1.247
+
+--- Mecz 2-os: heurystyczny vs losowy (4000 rozdan) ---
+  rozdanie 500/4000 (0s)  heurystyczny: +0.470  losowy: -0.470
+  rozdanie 1000/4000 (0s)  heurystyczny: +0.727  losowy: -0.727
+  rozdanie 1500/4000 (0s)  heurystyczny: +0.705  losowy: -0.705
+  rozdanie 2000/4000 (0s)  heurystyczny: +0.722  losowy: -0.722
+  rozdanie 2500/4000 (0s)  heurystyczny: +0.823  losowy: -0.823
+  rozdanie 3000/4000 (0s)  heurystyczny: +0.829  losowy: -0.829
+  rozdanie 3500/4000 (0s)  heurystyczny: +0.820  losowy: -0.820
+  rozdanie 4000/4000 (0s)  heurystyczny: +0.821  losowy: -0.821
+
+================================================================================================
+PODSUMOWANIE POJEDYNKOW 2-OSOBOWYCH (4000 rozdan na pare, rotacja miejsc 50/50)
+================================================================================================
+mecz (A vs B)                 sr. A  +-95% CI     ms A     ms B  werdykt
+reinforce vs mcts            -0.404     0.142    0.080   13.216  mcts istotnie lepszy
+reinforce vs heurystyczny    -0.094     0.119    0.047    0.000  brak istotnej roznicy
+reinforce vs losowy          +0.949     0.156    0.051    0.000  reinforce istotnie lepszy
+mcts vs heurystyczny         +0.397     0.089   13.331    0.000  mcts istotnie lepszy
+mcts vs losowy               +1.247     0.128   13.392    0.001  mcts istotnie lepszy
+heurystyczny vs losowy       +0.821     0.125    0.000    0.000  heurystyczny istotnie lepszy
+
+Kontrola zero-sumowosci (maks. odchylenie): 0.000000 (powinno byc 0)
+Koszt decyzji (2-os): MCTS jest srednio ~164x wolniejszy od REINFORCE (13.216 ms vs 0.080 ms).
+Wykres zapisany: wyniki_testow/exp4_2os_bazowy.png

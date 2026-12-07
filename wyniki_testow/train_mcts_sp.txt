@@ -1,0 +1,16 @@
+Start treningu | tryb=mcts_sp | batchy=5000 x 64 rozdan | MCTS=100 iters | p_mix=0.35 | udzial_mcts=0.3
+Model: reinforce_mcts_sp.pt | Log CSV: wyniki_testow/log_mcts_sp.csv
+  [batch  500/5000] ( 209.3s) faza=mcts     strata=+0.0465 ent=0.144 | vs_boty=+0.008 | eval 2os vs heur=+0.765, vs los=+0.552
+  [batch 1000/5000] ( 414.5s) faza=mcts     strata=+0.0321 ent=0.105 | vs_boty=+0.328 | eval 2os vs heur=+0.760, vs los=+0.500
+  [batch 1500/5000] ( 627.5s) faza=mcts     strata=+0.0627 ent=0.098 | vs_boty=+1.703 | eval 2os vs heur=+0.805, vs los=+0.575
+  [batch 2000/5000] ( 686.9s) faza=selfplay strata=+0.0209 ent=0.297 | eval 2os vs heur=+0.345, vs los=+1.202
+  [batch 2500/5000] ( 743.3s) faza=selfplay strata=+0.0002 ent=0.426 | eval 2os vs heur=+0.163, vs los=+0.525
+  [batch 3000/5000] ( 803.4s) faza=selfplay strata=+0.1115 ent=0.456 | eval 2os vs heur=-0.292, vs los=+1.062
+  [batch 3500/5000] ( 864.3s) faza=selfplay strata=+0.0263 ent=0.409 | eval 2os vs heur=+0.117, vs los=+0.463
+  [batch 4000/5000] ( 924.7s) faza=selfplay strata=+0.1859 ent=0.126 | eval 2os vs heur=+0.035, vs los=+1.125
+  [batch 4500/5000] ( 986.7s) faza=selfplay strata=+0.1653 ent=0.115 | eval 2os vs heur=+0.155, vs los=+1.008
+  [batch 5000/5000] (1046.2s) faza=selfplay strata=+0.0512 ent=0.160 | eval 2os vs heur=+0.205, vs los=+0.740
+
+Zakonczono tryb 'mcts_sp' w 1046.2 s (17.44 min).
+Zapisano wagi: reinforce_mcts_sp.pt
+Zapisano log:  wyniki_testow/log_mcts_sp.csv

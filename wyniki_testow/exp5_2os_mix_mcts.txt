@@ -1,0 +1,21 @@
+Turniej 2-osobowy: 4000 rozdan na pare, MCTS 1000 iteracji, REINFORCE stochastyczny, model: reinforce_mix.pt
+
+--- Mecz 2-os: reinforce vs mcts (4000 rozdan) ---
+  rozdanie 500/4000 (15s)  reinforce: -0.056  mcts: +0.056
+  rozdanie 1000/4000 (29s)  reinforce: +0.194  mcts: -0.194
+  rozdanie 1500/4000 (44s)  reinforce: +0.113  mcts: -0.113
+  rozdanie 2000/4000 (61s)  reinforce: +0.084  mcts: -0.084
+  rozdanie 2500/4000 (76s)  reinforce: +0.169  mcts: -0.169
+  rozdanie 3000/4000 (91s)  reinforce: +0.168  mcts: -0.168
+  rozdanie 3500/4000 (106s)  reinforce: +0.142  mcts: -0.142
+  rozdanie 4000/4000 (121s)  reinforce: +0.157  mcts: -0.157
+
+================================================================================================
+PODSUMOWANIE POJEDYNKOW 2-OSOBOWYCH (4000 rozdan na pare, rotacja miejsc 50/50)
+================================================================================================
+mecz (A vs B)                 sr. A  +-95% CI     ms A     ms B  werdykt
+reinforce vs mcts            +0.157     0.115    0.085   13.388  reinforce istotnie lepszy
+
+Kontrola zero-sumowosci (maks. odchylenie): 0.000000 (powinno byc 0)
+Koszt decyzji (2-os): MCTS jest srednio ~157x wolniejszy od REINFORCE (13.388 ms vs 0.085 ms).
+Wykres zapisany: wyniki_testow/exp5_2os_mix_mcts.png

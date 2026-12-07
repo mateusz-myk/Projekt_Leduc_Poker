@@ -1,0 +1,16 @@
+Start treningu | tryb=mix | batchy=5000 x 64 rozdan | MCTS=100 iters | p_mix=0.35 | udzial_mcts=0.3
+Model: reinforce_mix.pt | Log CSV: wyniki_testow/log_mix.csv
+  [batch  500/5000] (  83.4s) faza=mix      strata=+0.1962 ent=0.241 | vs_boty=+1.589 | eval 2os vs heur=+0.080, vs los=+0.800
+  [batch 1000/5000] ( 168.5s) faza=mix      strata=+0.0556 ent=0.409 | vs_boty=-1.609 | eval 2os vs heur=+0.690, vs los=+0.935
+  [batch 1500/5000] ( 254.5s) faza=mix      strata=+0.0112 ent=0.501 | vs_boty=+1.444 | eval 2os vs heur=+0.125, vs los=+0.465
+  [batch 2000/5000] ( 337.7s) faza=mix      strata=+0.0441 ent=0.413 | vs_boty=+1.417 | eval 2os vs heur=+0.422, vs los=+0.843
+  [batch 2500/5000] ( 419.7s) faza=mix      strata=+0.1365 ent=0.378 | vs_boty=-0.769 | eval 2os vs heur=+0.233, vs los=+1.065
+  [batch 3000/5000] ( 502.6s) faza=mix      strata=+0.0383 ent=0.448 | vs_boty=-0.722 | eval 2os vs heur=+0.253, vs los=+0.608
+  [batch 3500/5000] ( 587.0s) faza=mix      strata=+0.1154 ent=0.385 | vs_boty=+1.048 | eval 2os vs heur=+0.182, vs los=+0.710
+  [batch 4000/5000] ( 672.1s) faza=mix      strata=+0.1095 ent=0.231 | vs_boty=-0.071 | eval 2os vs heur=+0.620, vs los=+0.985
+  [batch 4500/5000] ( 757.5s) faza=mix      strata=+0.0942 ent=0.476 | vs_boty=+1.281 | eval 2os vs heur=+0.150, vs los=+0.635
+  [batch 5000/5000] ( 844.6s) faza=mix      strata=+0.1051 ent=0.316 | vs_boty=+3.026 | eval 2os vs heur=+0.693, vs los=+0.995
+
+Zakonczono tryb 'mix' w 844.6 s (14.08 min).
+Zapisano wagi: reinforce_mix.pt
+Zapisano log:  wyniki_testow/log_mix.csv

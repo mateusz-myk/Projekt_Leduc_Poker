@@ -1,0 +1,119 @@
+Turniej: 6000 rozdan, MCTS 1000 iteracji, REINFORCE zachlanny, model: reinforce.pt
+  rozdanie 60/6000 (2s)  losowy: -1.650  mcts: -0.458  reinforce: +2.108
+  rozdanie 120/6000 (5s)  losowy: -1.450  mcts: -0.167  reinforce: +1.617
+  rozdanie 180/6000 (7s)  losowy: -1.392  mcts: -0.033  reinforce: +1.425
+  rozdanie 240/6000 (10s)  losowy: -1.542  mcts: +0.375  reinforce: +1.167
+  rozdanie 300/6000 (12s)  losowy: -1.570  mcts: +0.058  reinforce: +1.512
+  rozdanie 360/6000 (15s)  losowy: -1.576  mcts: +0.206  reinforce: +1.371
+  rozdanie 420/6000 (17s)  losowy: -1.846  mcts: +0.606  reinforce: +1.240
+  rozdanie 480/6000 (19s)  losowy: -1.999  mcts: +0.789  reinforce: +1.210
+  rozdanie 540/6000 (22s)  losowy: -1.809  mcts: +0.712  reinforce: +1.097
+  rozdanie 600/6000 (25s)  losowy: -1.867  mcts: +0.771  reinforce: +1.097
+  rozdanie 660/6000 (27s)  losowy: -1.878  mcts: +0.755  reinforce: +1.123
+  rozdanie 720/6000 (30s)  losowy: -1.769  mcts: +0.729  reinforce: +1.040
+  rozdanie 780/6000 (32s)  losowy: -1.772  mcts: +0.780  reinforce: +0.992
+  rozdanie 840/6000 (34s)  losowy: -1.731  mcts: +0.673  reinforce: +1.058
+  rozdanie 900/6000 (37s)  losowy: -1.599  mcts: +0.624  reinforce: +0.976
+  rozdanie 960/6000 (39s)  losowy: -1.596  mcts: +0.617  reinforce: +0.979
+  rozdanie 1020/6000 (42s)  losowy: -1.645  mcts: +0.556  reinforce: +1.088
+  rozdanie 1080/6000 (44s)  losowy: -1.581  mcts: +0.544  reinforce: +1.037
+  rozdanie 1140/6000 (47s)  losowy: -1.577  mcts: +0.583  reinforce: +0.993
+  rozdanie 1200/6000 (49s)  losowy: -1.550  mcts: +0.542  reinforce: +1.008
+  rozdanie 1260/6000 (52s)  losowy: -1.540  mcts: +0.577  reinforce: +0.964
+  rozdanie 1320/6000 (54s)  losowy: -1.542  mcts: +0.510  reinforce: +1.033
+  rozdanie 1380/6000 (57s)  losowy: -1.521  mcts: +0.505  reinforce: +1.016
+  rozdanie 1440/6000 (59s)  losowy: -1.581  mcts: +0.565  reinforce: +1.016
+  rozdanie 1500/6000 (62s)  losowy: -1.611  mcts: +0.589  reinforce: +1.022
+  rozdanie 1560/6000 (64s)  losowy: -1.603  mcts: +0.621  reinforce: +0.982
+  rozdanie 1620/6000 (66s)  losowy: -1.604  mcts: +0.598  reinforce: +1.006
+  rozdanie 1680/6000 (69s)  losowy: -1.570  mcts: +0.560  reinforce: +1.009
+  rozdanie 1740/6000 (71s)  losowy: -1.535  mcts: +0.554  reinforce: +0.982
+  rozdanie 1800/6000 (74s)  losowy: -1.568  mcts: +0.573  reinforce: +0.994
+  rozdanie 1860/6000 (76s)  losowy: -1.558  mcts: +0.620  reinforce: +0.938
+  rozdanie 1920/6000 (79s)  losowy: -1.544  mcts: +0.633  reinforce: +0.912
+  rozdanie 1980/6000 (81s)  losowy: -1.537  mcts: +0.629  reinforce: +0.908
+  rozdanie 2040/6000 (84s)  losowy: -1.530  mcts: +0.615  reinforce: +0.915
+  rozdanie 2100/6000 (86s)  losowy: -1.500  mcts: +0.573  reinforce: +0.926
+  rozdanie 2160/6000 (89s)  losowy: -1.495  mcts: +0.577  reinforce: +0.918
+  rozdanie 2220/6000 (91s)  losowy: -1.504  mcts: +0.532  reinforce: +0.972
+  rozdanie 2280/6000 (94s)  losowy: -1.480  mcts: +0.518  reinforce: +0.962
+  rozdanie 2340/6000 (96s)  losowy: -1.472  mcts: +0.535  reinforce: +0.936
+  rozdanie 2400/6000 (99s)  losowy: -1.476  mcts: +0.545  reinforce: +0.931
+  rozdanie 2460/6000 (101s)  losowy: -1.479  mcts: +0.544  reinforce: +0.936
+  rozdanie 2520/6000 (104s)  losowy: -1.505  mcts: +0.509  reinforce: +0.996
+  rozdanie 2580/6000 (106s)  losowy: -1.512  mcts: +0.523  reinforce: +0.989
+  rozdanie 2640/6000 (109s)  losowy: -1.523  mcts: +0.508  reinforce: +1.015
+  rozdanie 2700/6000 (111s)  losowy: -1.513  mcts: +0.469  reinforce: +1.044
+  rozdanie 2760/6000 (114s)  losowy: -1.502  mcts: +0.471  reinforce: +1.031
+  rozdanie 2820/6000 (116s)  losowy: -1.495  mcts: +0.481  reinforce: +1.014
+  rozdanie 2880/6000 (119s)  losowy: -1.496  mcts: +0.506  reinforce: +0.989
+  rozdanie 2940/6000 (121s)  losowy: -1.516  mcts: +0.530  reinforce: +0.986
+  rozdanie 3000/6000 (123s)  losowy: -1.500  mcts: +0.542  reinforce: +0.958
+  rozdanie 3060/6000 (126s)  losowy: -1.499  mcts: +0.530  reinforce: +0.969
+  rozdanie 3120/6000 (128s)  losowy: -1.502  mcts: +0.512  reinforce: +0.990
+  rozdanie 3180/6000 (131s)  losowy: -1.511  mcts: +0.504  reinforce: +1.007
+  rozdanie 3240/6000 (133s)  losowy: -1.521  mcts: +0.514  reinforce: +1.007
+  rozdanie 3300/6000 (136s)  losowy: -1.513  mcts: +0.510  reinforce: +1.003
+  rozdanie 3360/6000 (138s)  losowy: -1.504  mcts: +0.519  reinforce: +0.984
+  rozdanie 3420/6000 (141s)  losowy: -1.523  mcts: +0.513  reinforce: +1.010
+  rozdanie 3480/6000 (143s)  losowy: -1.550  mcts: +0.498  reinforce: +1.052
+  rozdanie 3540/6000 (146s)  losowy: -1.561  mcts: +0.516  reinforce: +1.044
+  rozdanie 3600/6000 (148s)  losowy: -1.564  mcts: +0.520  reinforce: +1.044
+  rozdanie 3660/6000 (151s)  losowy: -1.547  mcts: +0.524  reinforce: +1.023
+  rozdanie 3720/6000 (153s)  losowy: -1.542  mcts: +0.507  reinforce: +1.035
+  rozdanie 3780/6000 (156s)  losowy: -1.554  mcts: +0.535  reinforce: +1.019
+  rozdanie 3840/6000 (158s)  losowy: -1.558  mcts: +0.519  reinforce: +1.039
+  rozdanie 3900/6000 (160s)  losowy: -1.543  mcts: +0.508  reinforce: +1.035
+  rozdanie 3960/6000 (163s)  losowy: -1.520  mcts: +0.499  reinforce: +1.020
+  rozdanie 4020/6000 (165s)  losowy: -1.494  mcts: +0.481  reinforce: +1.013
+  rozdanie 4080/6000 (168s)  losowy: -1.497  mcts: +0.490  reinforce: +1.007
+  rozdanie 4140/6000 (170s)  losowy: -1.484  mcts: +0.494  reinforce: +0.990
+  rozdanie 4200/6000 (173s)  losowy: -1.501  mcts: +0.506  reinforce: +0.996
+  rozdanie 4260/6000 (175s)  losowy: -1.501  mcts: +0.513  reinforce: +0.988
+  rozdanie 4320/6000 (177s)  losowy: -1.505  mcts: +0.524  reinforce: +0.981
+  rozdanie 4380/6000 (180s)  losowy: -1.518  mcts: +0.536  reinforce: +0.982
+  rozdanie 4440/6000 (182s)  losowy: -1.515  mcts: +0.530  reinforce: +0.986
+  rozdanie 4500/6000 (185s)  losowy: -1.510  mcts: +0.526  reinforce: +0.983
+  rozdanie 4560/6000 (187s)  losowy: -1.518  mcts: +0.525  reinforce: +0.993
+  rozdanie 4620/6000 (190s)  losowy: -1.538  mcts: +0.549  reinforce: +0.989
+  rozdanie 4680/6000 (192s)  losowy: -1.544  mcts: +0.546  reinforce: +0.998
+  rozdanie 4740/6000 (195s)  losowy: -1.543  mcts: +0.535  reinforce: +1.009
+  rozdanie 4800/6000 (197s)  losowy: -1.548  mcts: +0.532  reinforce: +1.016
+  rozdanie 4860/6000 (199s)  losowy: -1.562  mcts: +0.547  reinforce: +1.015
+  rozdanie 4920/6000 (202s)  losowy: -1.553  mcts: +0.552  reinforce: +1.000
+  rozdanie 4980/6000 (204s)  losowy: -1.555  mcts: +0.553  reinforce: +1.002
+  rozdanie 5040/6000 (206s)  losowy: -1.555  mcts: +0.566  reinforce: +0.988
+  rozdanie 5100/6000 (209s)  losowy: -1.549  mcts: +0.569  reinforce: +0.979
+  rozdanie 5160/6000 (211s)  losowy: -1.533  mcts: +0.557  reinforce: +0.976
+  rozdanie 5220/6000 (214s)  losowy: -1.537  mcts: +0.558  reinforce: +0.979
+  rozdanie 5280/6000 (217s)  losowy: -1.542  mcts: +0.543  reinforce: +1.000
+  rozdanie 5340/6000 (219s)  losowy: -1.538  mcts: +0.542  reinforce: +0.996
+  rozdanie 5400/6000 (222s)  losowy: -1.537  mcts: +0.536  reinforce: +1.000
+  rozdanie 5460/6000 (224s)  losowy: -1.537  mcts: +0.534  reinforce: +1.003
+  rozdanie 5520/6000 (227s)  losowy: -1.533  mcts: +0.534  reinforce: +0.999
+  rozdanie 5580/6000 (229s)  losowy: -1.522  mcts: +0.549  reinforce: +0.973
+  rozdanie 5640/6000 (232s)  losowy: -1.515  mcts: +0.548  reinforce: +0.967
+  rozdanie 5700/6000 (234s)  losowy: -1.510  mcts: +0.531  reinforce: +0.979
+  rozdanie 5760/6000 (236s)  losowy: -1.519  mcts: +0.538  reinforce: +0.981
+  rozdanie 5820/6000 (239s)  losowy: -1.522  mcts: +0.559  reinforce: +0.963
+  rozdanie 5880/6000 (242s)  losowy: -1.517  mcts: +0.556  reinforce: +0.961
+  rozdanie 5940/6000 (244s)  losowy: -1.525  mcts: +0.557  reinforce: +0.968
+  rozdanie 6000/6000 (247s)  losowy: -1.504  mcts: +0.548  reinforce: +0.956
+
+========================================================================
+WYNIKI (6000 rozdan, kazdy agent gral w kazdym rozdaniu)
+========================================================================
+agent        sr. wyplata   +-95% CI      suma  ms/decyzja  decyzji
+losowy            -1.504      0.160   -9024.0       0.001    13391
+mcts              +0.548      0.180   +3285.5      17.689    13874
+reinforce         +0.956      0.190   +5738.5       0.056    16313
+
+Kontrola zero-sumowosci: suma srednich wyplat = +0.000000 (powinno byc 0)
+
+Porownania parami (sredna roznica wyplat na rozdanie, test sparowany):
+  reinforce - mcts: +0.409 +-0.334  -> reinforce istotnie lepszy
+  reinforce - losowy: +2.460 +-0.301  -> reinforce istotnie lepszy
+  mcts - losowy: +2.052 +-0.282  -> mcts istotnie lepszy
+
+Koszt decyzji: MCTS jest srednio ~315x wolniejszy od REINFORCE.
+Wykres zapisany: turniej.png
